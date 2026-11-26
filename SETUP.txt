@@ -1,0 +1,11 @@
+NOCTURNE GOTHIC GITHUB PROFILE
+
+1. Extract this ZIP.
+2. Open README.md and replace every YOUR_USERNAME with your GitHub username.
+3. Replace YOUR_DISCORD_ID with your Discord user ID, or remove the Discord badge/link if you do not want it.
+4. Create a PUBLIC GitHub repository named exactly your GitHub username.
+5. Upload README.md and the .github folder (including workflows/snake.yml) to the repository.
+6. Commit the files. In the repository, open Actions and run 'Generate Contribution Snake' once if needed.
+7. The snake appears after the workflow successfully publishes the output branch. GitHub stats and external badges are served by third-party services and may occasionally be unavailable.
+
+Note: GitHub README files do not support custom CSS backgrounds. The animated header/footer images provide the gothic visual theme.
